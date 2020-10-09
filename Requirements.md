@@ -8,6 +8,7 @@
 ### Operational
 * cross-platform
 ### Security requirements
-* user access linked to VLAN
-* enterprise access: only for staff direct acces
+* User access linked to VLAN
+* Enterprise access: only for staff direct access
+* Localhost of a web app
 
