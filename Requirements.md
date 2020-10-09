@@ -9,5 +9,5 @@
 * cross-platform
 ### Security requirements
 * user access linked to VLAN
-* enterprise access: only for staff
+* enterprise access: only for staff direct acces
 
