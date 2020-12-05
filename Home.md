@@ -1,2 +1,1 @@
-
-# This is a web application which will help to deliver orders in restaurants, hotels, pubs, etc.
+# Main info about project called (maybe) FICHA
